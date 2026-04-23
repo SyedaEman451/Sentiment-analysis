@@ -250,7 +250,7 @@ export default function SplashScreen({ onEnter }) {
             color:"rgba(122,63,145,.08)", zIndex:0,
           }}
         >
-          LIMI AI
+          GENE AI
         </div>
 
         {/* LEFT PANEL */}
@@ -277,8 +277,8 @@ export default function SplashScreen({ onEnter }) {
               marginBottom:16,
             }}
           >
-            <span style={{ display:"inline-block", animation: phase >= 1 ? "letter-spin-in .7s 0s cubic-bezier(.34,1.56,.64,1) both" : "none", opacity: phase >= 1 ? 1 : 0 }}>L</span>
-            {"imi".split("").map((ch, i) => (
+            <span style={{ display:"inline-block", animation: phase >= 1 ? "letter-spin-in .8s 0s cubic-bezier(.34,1.56,.64,1) both" : "none", opacity: phase >= 1 ? 1 : 0 }}>G</span>
+            {"en".split("").map((ch, i) => (
               <span key={i} style={{ display:"inline-block", animation: phase >= 1 ? `letter-normal-in .5s ${.1+i*.07}s cubic-bezier(.16,1,.3,1) both` : "none", opacity: phase >= 1 ? 1 : 0 }}>{ch}</span>
             ))}
             <span style={{ display:"inline-block", width:"0.25em" }}/>

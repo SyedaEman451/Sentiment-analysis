@@ -44,7 +44,7 @@ export default function Dashboard() {
   const handleDelete = (i) => {
     const updated = history.filter((_, idx) => idx !== i);
     setHistory(updated);
-    localStorage.setItem("limi-history", JSON.stringify(updated));
+    localStorage.setItem("gen-history", JSON.stringify(updated));
   };
 
   return (
@@ -161,7 +161,7 @@ export default function Dashboard() {
               <div className="w-8 h-8 rounded-xl flex items-center justify-center text-white font-black text-sm"
                 style={{ background:`linear-gradient(135deg,${P.dark},${P.mid})`, fontFamily:"'Syne',sans-serif" }}>L</div>
               <span className="font-black text-base" style={{ fontFamily:"'Syne',sans-serif", color:P.dark }}>
-                Limi <span style={{ color:P.mid }}>AI</span>
+                Gen <span style={{ color:P.mid }}>AI</span>
               </span>
             </div>
 
